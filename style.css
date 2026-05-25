@@ -149,18 +149,31 @@ header {
 
 .hero-content {
   display: inline-block;
+}
+
+.hero-content.animate {
   animation: slide .9s linear forwards;
 }
 
 @keyframes fadein {
   from { opacity: 0; }
-  to { opacity: 1;}
+  to { opacity: 1; }
 }
 
+/* remove animation from here */
 .myimg img {
+  opacity: 0; /* hidden by default */
+}
+
+.navbar a {
+  opacity: 0; /* hidden by default */
+}
+
+/* add animate class to trigger it */
+.myimg img.animate {
   animation: fadein 1.7s ease-out forwards;
 }
 
-.navbar a{
+.navbar a.animate {
   animation: fadein 1.7s ease-out forwards;
 }

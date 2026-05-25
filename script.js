@@ -49,3 +49,17 @@ window.addEventListener('load', () => {   /* wait for full page load */
   draw();
 
 });
+
+const heroContent = document.querySelector(".hero-content");
+const myImg = document.querySelector(".myimg img");
+const navLinks = document.querySelectorAll(".navbar a");
+
+document.addEventListener("click", () => {
+  heroContent.classList.add("animate");
+  myImg.classList.add("animate");
+  navLinks.forEach(link => link.classList.add("animate")); // loops through all navbar links
+});
+
+heroContent.addEventListener("click", (e) => {
+  e.stopPropagation();
+});
